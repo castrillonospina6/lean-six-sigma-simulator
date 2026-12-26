@@ -23,13 +23,13 @@
     "react",
     "typescript"
   ],
-  "homepage": "https://TU-USUARIO.github.io/lean-six-sigma-simulator/",
+  "homepage": "https://castrillonospina6.github.io/lean-six-sigma-simulator/",
   "bugs": {
-    "url": "https://github.com/TU-USUARIO/lean-six-sigma-simulator/issues"
+    "url": "https://github.com/castrillonospina6/lean-six-sigma-simulator/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TU-USUARIO/lean-six-sigma-simulator.git"
+    "url": "git+https://github.com/castrillonospina6/lean-six-sigma-simulator.git"
   },
   "license": "MIT",
   "author": "castrillon Ospina",

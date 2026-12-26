@@ -8,12 +8,12 @@
 
 47 herramientas, desde 5S hasta DOE con superficie de respuesta, cada una con teoría, fórmulas y un simulador con reto y puntaje.
 
-[![CI](https://github.com/TU-USUARIO/lean-six-sigma-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/TU-USUARIO/lean-six-sigma-simulator/actions/workflows/ci.yml)
+[![CI](https://github.com/castrillonospina6/lean-six-sigma-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/castrillonospina6/lean-six-sigma-simulator/actions/workflows/ci.yml)
 [![Licencia MIT](https://img.shields.io/badge/licencia-MIT-15233f.svg)](LICENSE)
-[![Demo en vivo](https://img.shields.io/badge/demo-en%20vivo-f2b705.svg)](https://TU-USUARIO.github.io/lean-six-sigma-simulator/)
+[![Demo en vivo](https://img.shields.io/badge/demo-en%20vivo-f2b705.svg)](https://castrillonospina6.github.io/lean-six-sigma-simulator/)
 [![PRs bienvenidos](https://img.shields.io/badge/PRs-bienvenidos-2f855a.svg)](CONTRIBUTING.md)
 
-[**Abrir la demo**](https://TU-USUARIO.github.io/lean-six-sigma-simulator/) · [Contribuir](CONTRIBUTING.md) · [Hoja de ruta](ROADMAP.md) · [English](README.en.md)
+[**Abrir la demo**](https://castrillonospina6.github.io/lean-six-sigma-simulator/) · [Contribuir](CONTRIBUTING.md) · [Hoja de ruta](ROADMAP.md) · [English](README.en.md)
 
 <img src="docs/screenshots/home.png" alt="Mapa de herramientas de Planta LSS organizado por cinturón y fase DMAIC" width="860" />
 
@@ -59,7 +59,7 @@ Además: mapa de herramientas por cinturón y fase DMAIC, seguimiento del progre
 Necesitas [Node.js](https://nodejs.org/) 20.19 o superior.
 
 ```bash
-git clone https://github.com/TU-USUARIO/lean-six-sigma-simulator.git
+git clone https://github.com/castrillonospina6/lean-six-sigma-simulator.git
 cd lean-six-sigma-simulator
 npm install
 npm run dev
@@ -97,7 +97,7 @@ src/
 
 ## Contribuir
 
-Hay mucho por hacer y cualquier ayuda cuenta: corregir una fórmula, mejorar una explicación, traducir, proponer una herramienta nueva o crear un simulador completo. Empieza por la [guía de contribución](CONTRIBUTING.md) y busca los issues marcados como [`good first issue`](https://github.com/TU-USUARIO/lean-six-sigma-simulator/labels/good%20first%20issue).
+Hay mucho por hacer y cualquier ayuda cuenta: corregir una fórmula, mejorar una explicación, traducir, proponer una herramienta nueva o crear un simulador completo. Empieza por la [guía de contribución](CONTRIBUTING.md) y busca los issues marcados como [`good first issue`](https://github.com/castrillonospina6/lean-six-sigma-simulator/labels/good%20first%20issue).
 
 Si eres docente o profesional y encuentras un error conceptual, abre un issue con la plantilla **Error conceptual**: esa revisión es tan valiosa como el código.
 

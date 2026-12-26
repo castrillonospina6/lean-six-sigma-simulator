@@ -16,7 +16,7 @@ Gracias por querer mejorar Planta LSS. Este proyecto vive de dos tipos de aporte
 ## Preparar el entorno
 
 ```bash
-git clone https://github.com/TU-USUARIO/lean-six-sigma-simulator.git
+git clone https://github.com/castrillonospina6/lean-six-sigma-simulator.git
 cd lean-six-sigma-simulator
 npm install
 npm run dev

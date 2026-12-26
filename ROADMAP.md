@@ -28,4 +28,4 @@ Este es el plan de trabajo abierto. Si quieres tomar algo, comenta en el issue c
 - [ ] Planeación agregada (S&OP), ruteo de vehículos y almacenes.
 - [ ] Lean & Green: huella de carbono en el VSM.
 
-¿Falta algo? [Propón una herramienta](https://github.com/TU-USUARIO/lean-six-sigma-simulator/issues/new?template=nueva_herramienta.yml).
+¿Falta algo? [Propón una herramienta](https://github.com/castrillonospina6/lean-six-sigma-simulator/issues/new?template=nueva_herramienta.yml).

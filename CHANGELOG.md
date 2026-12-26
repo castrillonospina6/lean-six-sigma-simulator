@@ -11,4 +11,4 @@ Todos los cambios relevantes del proyecto se registran aquí. El formato sigue [
 - Mapa de herramientas por cinturón y fase DMAIC, página de progreso exportable a CSV y glosario de fórmulas.
 - Pruebas unitarias de estadística, DOE, colas, MRP y ergonomía contra valores de referencia.
 
-[1.0.0]: https://github.com/TU-USUARIO/lean-six-sigma-simulator/releases/tag/v1.0.0
+[1.0.0]: https://github.com/castrillonospina6/lean-six-sigma-simulator/releases/tag/v1.0.0

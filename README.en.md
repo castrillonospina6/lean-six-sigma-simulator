@@ -8,12 +8,12 @@
 
 47 tools, from 5S to response-surface DOE, each with theory, formulas and an interactive simulator with a scored challenge.
 
-[![CI](https://github.com/TU-USUARIO/lean-six-sigma-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/TU-USUARIO/lean-six-sigma-simulator/actions/workflows/ci.yml)
+[![CI](https://github.com/castrillonospina6/lean-six-sigma-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/castrillonospina6/lean-six-sigma-simulator/actions/workflows/ci.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-15233f.svg)](LICENSE)
-[![Live demo](https://img.shields.io/badge/demo-live-f2b705.svg)](https://TU-USUARIO.github.io/lean-six-sigma-simulator/)
+[![Live demo](https://img.shields.io/badge/demo-live-f2b705.svg)](https://castrillonospina6.github.io/lean-six-sigma-simulator/)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-2f855a.svg)](CONTRIBUTING.md)
 
-[**Open the demo**](https://TU-USUARIO.github.io/lean-six-sigma-simulator/) · [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Español](README.md)
+[**Open the demo**](https://castrillonospina6.github.io/lean-six-sigma-simulator/) · [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md) · [Español](README.md)
 
 <img src="docs/screenshots/home.png" alt="Planta LSS tool map organized by belt and DMAIC phase" width="860" />
 
@@ -42,7 +42,7 @@ Planta LSS runs every tool on the same case, a plastics plant making the CX-200 
 Requires [Node.js](https://nodejs.org/) 20.19 or later.
 
 ```bash
-git clone https://github.com/TU-USUARIO/lean-six-sigma-simulator.git
+git clone https://github.com/castrillonospina6/lean-six-sigma-simulator.git
 cd lean-six-sigma-simulator
 npm install
 npm run dev
@@ -56,7 +56,7 @@ React 19, TypeScript and Vite. No backend: progress is stored in the user's brow
 
 ## Contributing
 
-Formula fixes, clearer explanations, translations, new tools and new simulators are all welcome. Start with the [contributing guide](CONTRIBUTING.md) and look for issues labeled [`good first issue`](https://github.com/TU-USUARIO/lean-six-sigma-simulator/labels/good%20first%20issue).
+Formula fixes, clearer explanations, translations, new tools and new simulators are all welcome. Start with the [contributing guide](CONTRIBUTING.md) and look for issues labeled [`good first issue`](https://github.com/castrillonospina6/lean-six-sigma-simulator/labels/good%20first%20issue).
 
 ## License
 
