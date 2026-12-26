@@ -1,0 +1,17 @@
+name: Mejora
+description: Una idea para mejorar una herramienta existente o la experiencia general.
+labels: ['mejora']
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué problema resuelve
+      description: Describe la situación de uso, por ejemplo en clase o estudiando para una certificación.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Propuesta
+    validations:
+      required: true

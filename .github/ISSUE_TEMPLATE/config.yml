@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Preguntas y conversaciones
+    url: https://github.com/TU-USUARIO/lean-six-sigma-simulator/discussions
+    about: Dudas de uso, ideas sueltas o experiencias usando el simulador en clase.

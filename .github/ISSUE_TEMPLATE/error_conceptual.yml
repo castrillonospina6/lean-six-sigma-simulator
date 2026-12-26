@@ -1,0 +1,31 @@
+name: Error conceptual
+description: Una fórmula, explicación o respuesta de un reto no es correcta.
+labels: ['contenido']
+body:
+  - type: markdown
+    attributes:
+      value: Gracias por revisar el contenido. Este tipo de reporte es de los más valiosos para el proyecto.
+  - type: input
+    id: modulo
+    attributes:
+      label: Herramienta
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué está mal
+      description: Copia el texto, la fórmula o el resultado que consideras incorrecto.
+    validations:
+      required: true
+  - type: textarea
+    id: correccion
+    attributes:
+      label: Cómo debería ser
+    validations:
+      required: true
+  - type: input
+    id: fuente
+    attributes:
+      label: Fuente
+      description: Libro, norma o artículo que respalda la corrección (por ejemplo, Montgomery, Introduction to Statistical Quality Control, 8.ª ed., cap. 6).

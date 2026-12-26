@@ -1,0 +1,32 @@
+name: Nueva herramienta
+description: Propón una herramienta o técnica que todavía no está en el simulador.
+labels: ['nueva herramienta']
+body:
+  - type: input
+    id: nombre
+    attributes:
+      label: Herramienta
+      placeholder: Gráfico CUSUM
+    validations:
+      required: true
+  - type: dropdown
+    id: nivel
+    attributes:
+      label: Nivel
+      options: [Fundamentos, White / Yellow Belt, Green Belt, Black Belt, Ingeniería Industrial]
+    validations:
+      required: true
+  - type: textarea
+    id: practica
+    attributes:
+      label: Cómo se practicaría
+      description: Qué decisión tomaría el estudiante y qué vería cambiar. Piensa en el reto, no solo en la teoría.
+    validations:
+      required: true
+  - type: checkboxes
+    id: ayuda
+    attributes:
+      label: Participación
+      options:
+        - label: Me gustaría programarla yo
+        - label: Puedo revisar el contenido técnico
