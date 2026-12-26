@@ -32,7 +32,7 @@
     "url": "git+https://github.com/castrillonospina6/lean-six-sigma-simulator.git"
   },
   "license": "MIT",
-  "author": "castrillon Ospina",
+  "author": "Felipe Castrillon Ospina",
   "private": true,
   "type": "module",
   "engines": {
