@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/icon-192.png" alt="" width="88" height="88" />
+<img src="public/og-image.png" alt="" width="88" height="88" />
 
 # Planta LSS
 
